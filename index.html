@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laxmi Yadav | Portfolio</title>
+
+  <style>
+    /* ===== GENERAL ===== */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      color: #333;
+      background: #f9f9f9;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      background: #667eea;
+      color: #fff;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* ===== HERO ===== */
+    #hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+    }
+
+    .btn {
+      background: white;
+      color: #667eea;
+      padding: 10px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ddd;
+    }
+
+    /* ===== SECTIONS ===== */
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    /* ===== PROJECTS ===== */
+    .project-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      width: 250px;
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* ===== CALCULATOR SECTION ===== */
+    #calculator-section {
+      background: rgba(0,0,0,0.7);
+      position: fixed;
+      inset: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .calculator {
+      background: #fff;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+      width: 300px;
+      text-align: center;
+    }
+
+    #display {
+      width: 100%;
+      height: 50px;
+      margin-bottom: 10px;
+      text-align: right;
+      font-size: 20px;
+      border: none;
+      background: #f7f7f7;
+      padding: 10px;
+      border-radius: 10px;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    button {
+      padding: 15px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background: #eee;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #d1d1d1;
+    }
+
+    .equal {
+      background: #667eea;
+      color: #fff;
+    }
+
+    .close-btn {
+      margin-top: 15px;
+      background: #ff4d4d;
+      color: #fff;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #333;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header>
+    <nav>
+      <h1>Laxmi Yadav</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ====== HERO SECTION ====== -->
+  <section id="hero">
+    <h2>Frontend Developer Intern @ CodeAlpha</h2>
+    <p>Creating modern, responsive, and user-friendly web applications.</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- ====== ABOUT SECTION ====== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! I'm <strong>Laxmi Yadav</strong>, a passionate frontend developer skilled in HTML, CSS, and JavaScript. 
+      I enjoy turning creative ideas into functional and visually appealing websites.
+    </p>
+  </section>
+
+  <!-- ====== PROJECTS SECTION ====== -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project-container">
+
+      <!-- Project 1 -->
+      <div class="project-card">
+        <h3>Calculator App</h3>
+        <p>A simple calculator built using HTML, CSS, and JavaScript.</p>
+        <button class="btn" onclick="toggleCalculator()">Open Calculator</button>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <h3>Image Gallery</h3>
+        <p>Responsive image gallery with hover and filter effects.</p>
+      </div>
+
+    </div>
+  </section>
+
+      <!-- ====== CONTACT SECTION ====== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:laxmiyadav@gmail.com">laxmiyadav@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/laxmiyadav" target="_blank">linkedin.com/in/laxmiyadav</a></p>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>© 2025 Laxmi Yadav | CodeAlpha Internship Project</p>
+  </footer>
+
+  <script>
+    // ==== Calculator Logic ====
+    const display = document.getElementById("display");
+
+    function appendSymbol(symbol) {
+      display.value += symbol;
+    }
+
+    function clearDisplay() {
+      display.value = "";
+    }
+
+    function deleteLast() {
+      display.value = display.value.slice(0, -1);
+    }
+
+    function calculate() {
+      try {
+        display.value = eval(display.value);
+      } catch {
+        display.value = "Error";
+      }
+    }
+
+    // ==== Toggle Calculator Visibility ====
+    function toggleCalculator() {
+      const calcSection = document.getElementById("calculator-section");
+      calcSection.classList.toggle("hidden");
+    }
+  </script>
+</body>
+</html>
